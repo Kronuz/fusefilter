@@ -146,6 +146,8 @@ of the runs, and every row.
 
 ## 📚 Documentation
 
+- [Certainly Absent](https://kronuz.github.io/blog/fusefilter/):
+  the Familiars post on why it exists and how it works.
 - [ARCHITECTURE.md](ARCHITECTURE.md): lookup, construction, and the serialized
   form.
 - [docs/perf/comparators.md](docs/perf/comparators.md): the benchmark's method and
